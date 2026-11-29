@@ -1,18 +1,19 @@
 {
-  "lastRun": "2026-11-27",
+  "lastRun": "2026-11-29",
   "articlesAdded": 1,
   "newSlugs": [
-    "how-to/guelder-rose-viburnum-opulus-pruning-video-bridge.html"
+    "how-to/blackthorn-hedge-management-video-bridge.html"
   ],
   "videoIds": [
-    "tSI0sLH9e4M"
+    "Lcv2DvlUsm8"
   ],
   "filesModified": [
-    "how-to/guelder-rose-viburnum-opulus-pruning-video-bridge.html",
+    "how-to/blackthorn-hedge-management-video-bridge.html",
     "how-to/index.html",
-    "how-to/viburnum-tinus-hedge-pruning-video-bridge.html",
+    "how-to/hawthorn-hedge-trimming-video-bridge.html",
+    "how-to/mixed-wildlife-hedge-planting-video-bridge.html",
     "sitemap.xml",
-    "reports/2026-11-27-content.md",
+    "reports/2026-11-29-content.md",
     "reports/status.json"
   ],
   "status": "ok"
