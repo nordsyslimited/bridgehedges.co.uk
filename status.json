@@ -1,17 +1,17 @@
 {
-  "lastAuditAt": "2026-11-28T07:30:00Z",
+  "lastAuditAt": "2026-11-29T07:30:00Z",
   "auditStatus": "issues",
-  "issueCount": 11,
-  "note": "Auto-fixed: nothing today. 11 needs-review: highways-act @graph + no video (carry-over); lonicera + planting-bare-root missing yt-play (carry-over); services/tree coastal content all 6 pages (carry-over); duplicate video IDs 4WSjAk_xzCA + _Dc3B2I7bu4 (carry-over); YouTube liveness unverifiable (carry-over); og:type missing on 17 non-article pages (carry-over); NEW analytics.js absent from 2 JS-redirect stubs (hedge-planting + hedge-removal). New article (sympathetic, 68th) passes all checks.",
-  "reportFile": "reports/2026-11-28-audit.md",
-  "lastNightlyContentAt": "2026-11-28",
+  "issueCount": 7,
+  "note": "Auto-fixed: nothing today. 7 needs-review: highways-act @graph + no video (carry-over); lonicera + planting-bare-root missing yt-play (carry-over); services/tree coastal content all 6 pages (carry-over); duplicate video IDs 4WSjAk_xzCA + _Dc3B2I7bu4 (carry-over); YouTube liveness unverifiable (carry-over); og:type missing on 18 non-article pages (carry-over, was 17). Analytics.js on redirect stubs CLEARED (carry-over issue was incorrect). New article (blackthorn, 69th) passes all checks.",
+  "reportFile": "reports/2026-11-29-audit.md",
+  "lastNightlyContentAt": "2026-11-29",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 68,
-  "lastSlug": "sympathetic-hedge-cutting-wildlife-video-bridge",
+  "articlesShipped": 69,
+  "lastSlug": "blackthorn-hedge-management-video-bridge",
   "lastVideo": {
-    "id": "-wtGsvYybjc",
-    "title": "Sympathetic hedge cutting – practical tips and insights!",
-    "channel": "UK Centre for Ecology & Hydrology (UKCEH)",
-    "channelUrl": "https://www.youtube.com/watch?v=-wtGsvYybjc"
+    "id": "Lcv2DvlUsm8",
+    "title": "Blackthorn - A Great Shrub / Small Tree for Wildlife - 4K",
+    "channel": "Gardening For Wildlife",
+    "channelUrl": "https://www.youtube.com/watch?v=Lcv2DvlUsm8"
   }
 }
