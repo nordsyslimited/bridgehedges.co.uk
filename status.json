@@ -1,12 +1,12 @@
 {
   "lastAuditAt": "2026-11-29T07:30:00Z",
   "auditStatus": "issues",
-  "issueCount": 7,
-  "note": "Auto-fixed: nothing today. 7 needs-review: highways-act @graph + no video (carry-over); lonicera + planting-bare-root missing yt-play (carry-over); services/tree coastal content all 6 pages (carry-over); duplicate video IDs 4WSjAk_xzCA + _Dc3B2I7bu4 (carry-over); YouTube liveness unverifiable (carry-over); og:type missing on 18 non-article pages (carry-over, was 17). Analytics.js on redirect stubs CLEARED (carry-over issue was incorrect). New article (blackthorn, 69th) passes all checks.",
-  "reportFile": "reports/2026-11-29-audit.md",
+  "issueCount": 8,
+  "note": "No auto-fixes today. 8 needs-review carry forward (highways-act @graph + no video; lonicera + planting-bare-root missing yt-play; services/tree/pruning coastal content; 2 shared video IDs; YouTube liveness unverifiable). New article (willow-pollarding, 64th) passes all checks.",
+  "reportFile": "reports/2026-11-23-audit.md",
   "lastNightlyContentAt": "2026-11-30",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 70,
+  "articlesShipped": 64,
   "lastSlug": "willow-pollarding-nailbourne-valley-video-bridge",
   "lastVideo": {
     "id": "9_niQnep3Og",
