@@ -4,14 +4,14 @@
   "issueCount": 7,
   "note": "Auto-fixed: nothing today. 7 needs-review: highways-act @graph + no video (carry-over); lonicera + planting-bare-root missing yt-play (carry-over); services/tree coastal content all 6 pages (carry-over); duplicate video IDs 4WSjAk_xzCA + _Dc3B2I7bu4 (carry-over); YouTube liveness unverifiable (carry-over); og:type missing on 18 non-article pages (carry-over, was 17). Analytics.js on redirect stubs CLEARED (carry-over issue was incorrect). New article (blackthorn, 69th) passes all checks.",
   "reportFile": "reports/2026-11-29-audit.md",
-  "lastNightlyContentAt": "2026-11-29",
+  "lastNightlyContentAt": "2026-11-30",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 69,
-  "lastSlug": "blackthorn-hedge-management-video-bridge",
+  "articlesShipped": 70,
+  "lastSlug": "willow-pollarding-nailbourne-valley-video-bridge",
   "lastVideo": {
-    "id": "Lcv2DvlUsm8",
-    "title": "Blackthorn - A Great Shrub / Small Tree for Wildlife - 4K",
-    "channel": "Gardening For Wildlife",
-    "channelUrl": "https://www.youtube.com/watch?v=Lcv2DvlUsm8"
+    "id": "9_niQnep3Og",
+    "title": "How to Pollard a Willow Tree | Expert Tips & Demonstration",
+    "channel": "New Wood Trees",
+    "channelUrl": "https://www.youtube.com/watch?v=9_niQnep3Og"
   }
 }
