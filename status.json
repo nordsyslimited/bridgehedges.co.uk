@@ -1,9 +1,9 @@
 {
-  "lastAuditAt": "2026-11-29T07:30:00Z",
+  "lastAuditAt": "2026-11-30T07:00:00Z",
   "auditStatus": "issues",
-  "issueCount": 7,
-  "note": "Auto-fixed: nothing today. 7 needs-review carry forward. New article (willow-pollarding, 70th) passes all checks.",
-  "reportFile": "reports/2026-11-29-audit.md",
+  "issueCount": 8,
+  "note": "Auto-fixed: 3 em-dashes (tall-laurel), 4 missing sitemap entries for orphaned articles. 1 new: 5 fully-written articles have no hub cards (removed by Nov 30 fix commit in error). 7 carry-overs unchanged.",
+  "reportFile": "reports/2026-11-30-audit.md",
   "lastNightlyContentAt": "2026-11-30",
   "lastNightlyContentStatus": "ok",
   "articlesShipped": 70,
