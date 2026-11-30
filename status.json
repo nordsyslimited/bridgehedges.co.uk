@@ -1,12 +1,12 @@
 {
   "lastAuditAt": "2026-11-29T07:30:00Z",
   "auditStatus": "issues",
-  "issueCount": 8,
-  "note": "No auto-fixes today. 8 needs-review carry forward (highways-act @graph + no video; lonicera + planting-bare-root missing yt-play; services/tree/pruning coastal content; 2 shared video IDs; YouTube liveness unverifiable). New article (willow-pollarding, 64th) passes all checks.",
-  "reportFile": "reports/2026-11-23-audit.md",
+  "issueCount": 7,
+  "note": "Auto-fixed: nothing today. 7 needs-review carry forward. New article (willow-pollarding, 70th) passes all checks.",
+  "reportFile": "reports/2026-11-29-audit.md",
   "lastNightlyContentAt": "2026-11-30",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 64,
+  "articlesShipped": 70,
   "lastSlug": "willow-pollarding-nailbourne-valley-video-bridge",
   "lastVideo": {
     "id": "9_niQnep3Og",
