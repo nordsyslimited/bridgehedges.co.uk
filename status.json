@@ -1,9 +1,9 @@
 {
-  "lastAuditAt": "2026-11-30T07:00:00Z",
+  "lastAuditAt": "2026-12-01T05:30:00Z",
   "auditStatus": "issues",
   "issueCount": 8,
-  "note": "Auto-fixed: 3 em-dashes (tall-laurel), 4 missing sitemap entries for orphaned articles. 1 new: 5 fully-written articles have no hub cards (removed by Nov 30 fix commit in error). 7 carry-overs unchanged.",
-  "reportFile": "reports/2026-11-30-audit.md",
+  "note": "No auto-fixes today. 8 carry-over issues unchanged: 5 orphaned articles missing index cards, highways-act @graph JSON-LD + no video embed, lonicera + planting-bare-root missing yt-play buttons, services/tree coastal content (6 pages), duplicate video IDs (2 pairs), YouTube liveness unverifiable, og:type missing on 18 non-article pages. New article verbena-bonariensis (71st) passes all P1 checks.",
+  "reportFile": "reports/2026-12-01-audit.md",
   "lastNightlyContentAt": "2026-12-01",
   "lastNightlyContentStatus": "ok",
   "articlesShipped": 71,
