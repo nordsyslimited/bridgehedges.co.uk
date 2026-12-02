@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "run": "nightly-content",
+  "status": "success",
+  "articlesShipped": 1,
+  "urls": [
+    "https://bridgehedges.co.uk/how-to/chaenomeles-flowering-quince-pruning-video-bridge.html"
+  ],
+  "videoUsed": {
+    "title": "How to prune a Chaenomeles (flowering quince)",
+    "channel": "mikebaldwin007",
+    "url": "https://www.youtube.com/watch?v=fAXKtPud8vk",
+    "id": "fAXKtPud8vk"
+  },
+  "filesModified": [
+    "how-to/chaenomeles-flowering-quince-pruning-video-bridge.html",
+    "how-to/index.html",
+    "sitemap.xml",
+    "how-to/pyracantha-hedge-pruning-video-bridge.html",
+    "reports/2026-12-02-content.md",
+    "reports/2026-12-02-status.json"
+  ]
+}
