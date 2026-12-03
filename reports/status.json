@@ -1,20 +1,7 @@
 {
-  "lastRun": "2026-11-29",
-  "articlesAdded": 1,
-  "newSlugs": [
-    "how-to/blackthorn-hedge-management-video-bridge.html"
-  ],
-  "videoIds": [
-    "Lcv2DvlUsm8"
-  ],
-  "filesModified": [
-    "how-to/blackthorn-hedge-management-video-bridge.html",
-    "how-to/index.html",
-    "how-to/hawthorn-hedge-trimming-video-bridge.html",
-    "how-to/mixed-wildlife-hedge-planting-video-bridge.html",
-    "sitemap.xml",
-    "reports/2026-11-29-content.md",
-    "reports/status.json"
-  ],
+  "last_run": "2026-12-03",
+  "last_article": "banksian-rose-wall-screen-pruning-burncoose-video-bridge.html",
+  "last_video_id": "TtUrE0YWdKw",
+  "articles_total": 74,
   "status": "ok"
 }
