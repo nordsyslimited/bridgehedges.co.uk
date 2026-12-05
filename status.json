@@ -1,17 +1,17 @@
 {
-  "lastAuditAt": "2026-12-04T05:30:00Z",
+  "lastAuditAt": "2026-12-05T05:30:00Z",
   "auditStatus": "issues",
-  "issueCount": 7,
-  "note": "No auto-fixes today. 7 carry-over needs-review items: 5 orphaned articles missing index cards, highways-act @graph JSON-LD, services/tree coastal content (5 pages), duplicate video IDs (2 pairs), og:type missing on 18 non-article pages.",
-  "reportFile": "reports/2026-12-04-audit.md",
-  "lastNightlyContentAt": "2026-12-04",
+  "issueCount": 9,
+  "note": "No auto-fixes today. 9 needs-review items: 2 new (lonicera + planting-bare-root missing video embeds in Watch First callouts), 7 carry-over (5 orphaned index cards, highways-act @graph JSON-LD, services/tree coastal content on 5 pages, 2 duplicate video ID pairs, og:type missing on 18 non-article pages).",
+  "reportFile": "reports/2026-12-05-audit.md",
+  "lastNightlyContentAt": "2026-12-05",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 74,
-  "lastSlug": "japanese-cherry-drooping-branches-pruning-video-bridge",
+  "articlesShipped": 75,
+  "lastSlug": "philadelphus-mock-orange-pruning-video-bridge",
   "lastVideo": {
-    "id": "IvXAS99CN7U",
-    "title": "Japanese cherry with drooping branches - Burncoose Nurseries",
+    "id": "Po4dUhoLmOg",
+    "title": "Philadelphus (Mock Orange) Pruning - Burncoose Nurseries",
     "channel": "Burncoose Nurseries",
-    "channelUrl": "https://www.youtube.com/watch?v=IvXAS99CN7U"
+    "channelUrl": "https://www.youtube.com/watch?v=Po4dUhoLmOg"
   }
 }
