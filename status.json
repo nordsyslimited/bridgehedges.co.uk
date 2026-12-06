@@ -1,9 +1,9 @@
 {
-  "lastAuditAt": "2026-12-05T05:30:00Z",
+  "lastAuditAt": "2026-12-06T05:30:00Z",
   "auditStatus": "issues",
   "issueCount": 9,
-  "note": "No auto-fixes today. 9 needs-review items: 2 new (lonicera + planting-bare-root missing video embeds in Watch First callouts), 7 carry-over (5 orphaned index cards, highways-act @graph JSON-LD, services/tree coastal content on 5 pages, 2 duplicate video ID pairs, og:type missing on 18 non-article pages).",
-  "reportFile": "reports/2026-12-05-audit.md",
+  "note": "No auto-fixes today. 9 needs-review items: all carry-over (lonicera + planting-bare-root missing embeds, 5 orphaned index cards, highways-act @graph JSON-LD, services/tree coastal content on 6 pages, 2 duplicate video ID pairs, og:type missing on 18 non-article pages). New article paulownia all-clear.",
+  "reportFile": "reports/2026-12-06-audit.md",
   "lastNightlyContentAt": "2026-12-06",
   "lastNightlyContentStatus": "ok",
   "articlesShipped": 76,
