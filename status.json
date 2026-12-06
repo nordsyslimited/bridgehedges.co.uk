@@ -4,14 +4,14 @@
   "issueCount": 9,
   "note": "No auto-fixes today. 9 needs-review items: 2 new (lonicera + planting-bare-root missing video embeds in Watch First callouts), 7 carry-over (5 orphaned index cards, highways-act @graph JSON-LD, services/tree coastal content on 5 pages, 2 duplicate video ID pairs, og:type missing on 18 non-article pages).",
   "reportFile": "reports/2026-12-05-audit.md",
-  "lastNightlyContentAt": "2026-12-05",
+  "lastNightlyContentAt": "2026-12-06",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 75,
-  "lastSlug": "philadelphus-mock-orange-pruning-video-bridge",
+  "articlesShipped": 76,
+  "lastSlug": "paulownia-pruning-uplifting-video-bridge",
   "lastVideo": {
-    "id": "Po4dUhoLmOg",
-    "title": "Philadelphus (Mock Orange) Pruning - Burncoose Nurseries",
+    "id": "n3SZ6m-7NDk",
+    "title": "Paulownia kawakamii - Prune & Uplift - Burncoose Nurseries",
     "channel": "Burncoose Nurseries",
-    "channelUrl": "https://www.youtube.com/watch?v=Po4dUhoLmOg"
+    "channelUrl": "https://www.youtube.com/watch?v=n3SZ6m-7NDk"
   }
 }
