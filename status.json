@@ -1,17 +1,17 @@
 {
-  "lastAuditAt": "2026-12-06T05:30:00Z",
+  "lastAuditAt": "2026-12-07T05:30:00Z",
   "auditStatus": "issues",
   "issueCount": 9,
-  "note": "No auto-fixes today. 9 needs-review items: all carry-over (lonicera + planting-bare-root missing embeds, 5 orphaned index cards, highways-act @graph JSON-LD, services/tree coastal content on 6 pages, 2 duplicate video ID pairs, og:type missing on 18 non-article pages). New article paulownia all-clear.",
-  "reportFile": "reports/2026-12-06-audit.md",
-  "lastNightlyContentAt": "2026-12-06",
+  "note": "1 auto-fix: em-dashes in hypericum article. 9 carry-over needs-review: lonicera + planting-bare-root missing embeds, 5 orphaned index cards, highways-act @graph JSON-LD, services/tree coastal content on 6 pages, 2 duplicate video ID pairs, og:type missing on 18 non-article pages. New article hypericum all-clear after fix.",
+  "reportFile": "reports/2026-12-07-audit.md",
+  "lastNightlyContentAt": "2026-12-07",
   "lastNightlyContentStatus": "ok",
-  "articlesShipped": 76,
-  "lastSlug": "paulownia-pruning-uplifting-video-bridge",
+  "articlesShipped": 77,
+  "lastSlug": "hypericum-hidcote-hedge-pruning-video-bridge",
   "lastVideo": {
-    "id": "n3SZ6m-7NDk",
-    "title": "Paulownia kawakamii - Prune & Uplift - Burncoose Nurseries",
-    "channel": "Burncoose Nurseries",
-    "channelUrl": "https://www.youtube.com/watch?v=n3SZ6m-7NDk"
+    "id": "CjULXTcglWs",
+    "title": "How and why to cut back Hypericums",
+    "channel": "Ratoath Garden Centre",
+    "channelUrl": "https://www.youtube.com/watch?v=CjULXTcglWs"
   }
 }
