@@ -340,3 +340,12 @@ textarea { min-height: 140px; resize: vertical; }
 @media (max-width: 700px) {
  .topbar .wa-btn { display: none; }
 }
+/* contrast fix 2026-12-08 */
+div.container em{color:#c7a671!important;opacity:1!important}
+div.hero-actions a.btn.wa-btn-lg{background-color:#17833f!important;background-image:none!important}
+div.panel p.section-eyebrow{color:#c7a671!important;opacity:1!important}
+div.panel a{color:#c7a671!important;opacity:1!important}
+div.foot-grid p.foot-tagline{color:#c7a671!important;opacity:1!important}
+div.container a.wa-btn{background-color:#17833f!important;background-image:none!important}
+div.grid.grid-2 a.btn.wa-btn-lg{background-color:#17833f!important;background-image:none!important}
+div.prose span.guarantee-pill{color:#c7a671!important;opacity:1!important}
