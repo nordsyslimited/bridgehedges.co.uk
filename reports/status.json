@@ -1,7 +1,22 @@
 {
-  "last_run": "2026-12-09",
-  "last_article": "clematis-pruning-groups-wall-boundary-video-bridge.html",
-  "last_video_id": "_-mtXUN6St4",
-  "articles_total": 80,
-  "status": "ok"
+  "run_date": "2026-12-10",
+  "status": "success",
+  "articles_added": 1,
+  "new_article": {
+    "slug": "callistemon-bottlebrush-pruning-wall-shrub-video-bridge.html",
+    "title": "Callistemon (bottlebrush) pruning: a video companion for Bridge, Kent.",
+    "category": "Species care",
+    "video_id": "sgftQ486Exo",
+    "video_title": "Pruning Callistemon Part II",
+    "video_channel": "Burncoose Nurseries",
+    "date_published": "2026-12-10"
+  },
+  "files_changed": [
+    "how-to/callistemon-bottlebrush-pruning-wall-shrub-video-bridge.html",
+    "how-to/index.html",
+    "sitemap.xml",
+    "how-to/abutilon-pruning-screen-burncoose-video-bridge.html",
+    "reports/2026-12-10-content.md",
+    "reports/status.json"
+  ]
 }
